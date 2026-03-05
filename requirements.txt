@@ -1,0 +1,11 @@
+langgraph
+langchain
+pydantic
+pandas
+numpy
+yfinance
+pandas-ta
+faiss-cpu
+scikit-learn
+feedparser
+streamlit
